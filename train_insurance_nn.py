@@ -1,8 +1,6 @@
 """
 Predicting individual medical insurance charges with a Keras neural network.
 
-Sprint 12 project, TripleTen AI/ML.
-
 Pipeline:
   load -> explore -> split -> preprocess (fit on train only) -> build ->
   train with callbacks -> evaluate -> visualize -> compare against baselines
@@ -29,7 +27,6 @@ from sklearn.ensemble import RandomForestRegressor
 from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 from sklearn.model_selection import train_test_split
-from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from tensorflow import keras
 from tensorflow.keras import layers
@@ -426,7 +423,7 @@ def plot_model_comparison(nn_test, base):
 
     plt.figure(figsize=(8, 4.5))
     bars = plt.bar(names, maes, color=colors)
-    for b, v in zip(bars, maes):
+    for b, v in zip(bars, maes, strict=True):
         plt.text(b.get_x() + b.get_width() / 2, v + 60, f"${v:,.0f}",
                  ha="center", fontsize=10)
     plt.ylabel("test MAE ($, lower is better)")
