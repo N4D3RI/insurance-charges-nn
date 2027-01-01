@@ -36,7 +36,6 @@ np.random.seed(SEED)
 tf.random.set_seed(SEED)
 keras.utils.set_random_seed(SEED)
 
-DATA_URL = "https://raw.githubusercontent.com/TripleTen-DS/Dataset/refs/heads/main/insurance.csv"
 LOCAL_CSV = "insurance.csv"
 FIG_DIR = "figures"
 MODEL_DIR = "models"
@@ -51,7 +50,7 @@ TARGET = "charges"
 # ----------------------------------------------------------------------
 def load_and_explore():
     """Read the dataset and print everything the brief asks about."""
-    df = pd.read_csv(LOCAL_CSV) if os.path.exists(LOCAL_CSV) else pd.read_csv(DATA_URL)
+    df = pd.read_csv(LOCAL_CSV)
 
     print("=" * 70)
     print("PART 1: DATA LOADING AND EXPLORATION")

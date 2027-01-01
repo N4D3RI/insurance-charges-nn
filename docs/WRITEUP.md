@@ -114,4 +114,4 @@ Two calls in the script require scikit-learn 1.0 or newer: `get_feature_names_ou
 
 ## Dataset
 
-1,338 health insurance beneficiaries. Source: [TripleTen-DS/Dataset](https://raw.githubusercontent.com/TripleTen-DS/Dataset/refs/heads/main/insurance.csv)
+1,338 health insurance beneficiaries. Source: the public [Medical Cost Personal Datasets](https://kaggle.com/datasets/mirichoi0218/insurance) on Kaggle, included here as insurance.csv.
